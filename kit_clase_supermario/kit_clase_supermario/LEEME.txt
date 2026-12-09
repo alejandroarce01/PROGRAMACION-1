@@ -1,0 +1,63 @@
+KIT DE CLASE - SUPERMARIO EN PYTHON
+Programación I - Docente: Gregorio Cruz
+
+QUÉ ES
+Esta carpeta trae todos los archivos corregidos y nuevos para la clase.
+Las carpetas internas tienen la MISMA estructura que el proyecto de GitHub.
+
+CÓMO SE USA
+1. Descargue el proyecto original de GitHub:
+      https://github.com/marblexu/PythonSuperMario   (botón Code > Download ZIP)
+   Al descomprimir se crea la carpeta PythonSuperMario-master.
+   Dentro debe ver main.py y las carpetas source y resources.
+2. Copie TODO el contenido de esta carpeta dentro de PythonSuperMario-master
+   (donde está main.py). Las carpetas source y resources ya existen:
+   el kit solo agrega o reemplaza ARCHIVOS dentro de ellas.
+
+   ATENCIÓN: NO reemplace carpetas completas. En Mac, si arrastra "source"
+   con el Finder y elige "Reemplazar", se borra la carpeta original y el
+   juego deja de funcionar. Forma segura, desde la terminal, estando en la
+   carpeta que contiene a las dos:
+
+      macOS / Linux:  cp -R kit_clase_supermario/. PythonSuperMario-master/
+      Windows:        Copy-Item -Recurse -Force kit_clase_supermario\* PythonSuperMario-master\
+
+   Con el Finder: mantenga presionada Option al soltar y elija "Combinar".
+   Con el Explorador de Windows las carpetas se combinan solas; cuando
+   pregunte por archivos repetidos, elija reemplazarlos.
+3. Instale la librería:  pip3 install pygame-ce   (Windows: pip install pygame-ce)
+4. Ejecute desde la carpeta raíz:
+      cd PythonSuperMario-master
+      python3 main.py        (Windows: python main.py)
+
+OJO: PROYECTO EQUIVOCADO
+  Si al ejecutar aparece  ModuleNotFoundError: No module named 'scipy'
+  o el proyecto tiene carpetas "entities" y "classes", descargó OTRO juego
+  (super-mario-python). Este kit no sirve para ese proyecto.
+  Descargue el del paso 1.
+
+DÓNDE VA CADA ARCHIVO (ruta dentro de PythonSuperMario-master)
+
+ARCHIVOS QUE REEMPLAZAN A LOS ORIGINALES
+  source/components/player.py   Corrección del personaje invisible
+                                 (set_alpha(None) en 5 líneas y orden de update())
+                                 y lectura de la hoja de sprites desde el JSON
+  source/components/info.py     Icono de la pantalla de carga leído del JSON
+  source/constants.py           Nueva constante PLAYER_PERSONAJE = 'panda'
+  source/states/main_menu.py    Opción 1 = panda, opción 2 = Mario
+
+ARCHIVOS NUEVOS
+  resources/graphics/panda.png          Hoja de sprites del panda (ejemplo)
+  source/data/player/panda.json         Cuadros y velocidad del panda
+  plantilla_personaje/crear_panda.py       Dibuja el panda con código
+  plantilla_personaje/guia_panda.png       Guía: dibujos del panda ampliados y numerados
+
+QUÉ PERSONAJE SE USA
+  En source/constants.py está la línea:
+      PLAYER_PERSONAJE = 'panda'
+  'panda' es el nombre del JSON (source/data/player/panda.json), sin .json.
+  Dentro de ese JSON, "image_name" dice el nombre del PNG
+  (resources/graphics/panda.png), sin .png.
+
+NOTA
+  Los cambios de código y sus líneas exactas están en la guía de clase (Word).

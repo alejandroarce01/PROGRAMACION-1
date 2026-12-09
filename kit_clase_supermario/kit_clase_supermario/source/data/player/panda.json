@@ -1,0 +1,217 @@
+{
+    "image_name": "panda",
+    "image_frames": {
+        "right_small_normal": [
+            {
+                "x": 0,
+                "y": 16,
+                "width": 16,
+                "height": 16
+            },
+            {
+                "x": 20,
+                "y": 16,
+                "width": 16,
+                "height": 16
+            },
+            {
+                "x": 40,
+                "y": 16,
+                "width": 16,
+                "height": 16
+            },
+            {
+                "x": 60,
+                "y": 16,
+                "width": 16,
+                "height": 16
+            },
+            {
+                "x": 80,
+                "y": 16,
+                "width": 16,
+                "height": 16
+            },
+            {
+                "x": 100,
+                "y": 16,
+                "width": 16,
+                "height": 16
+            },
+            {
+                "x": 120,
+                "y": 16,
+                "width": 16,
+                "height": 16
+            },
+            {
+                "x": 140,
+                "y": 8,
+                "width": 16,
+                "height": 24
+            },
+            {
+                "x": 160,
+                "y": 16,
+                "width": 16,
+                "height": 16
+            },
+            {
+                "x": 180,
+                "y": 16,
+                "width": 16,
+                "height": 16
+            },
+            {
+                "x": 200,
+                "y": 16,
+                "width": 16,
+                "height": 16
+            }
+        ],
+        "right_big_normal": [
+            {
+                "x": 0,
+                "y": 34,
+                "width": 16,
+                "height": 32
+            },
+            {
+                "x": 20,
+                "y": 34,
+                "width": 16,
+                "height": 32
+            },
+            {
+                "x": 40,
+                "y": 34,
+                "width": 16,
+                "height": 32
+            },
+            {
+                "x": 60,
+                "y": 34,
+                "width": 16,
+                "height": 32
+            },
+            {
+                "x": 80,
+                "y": 34,
+                "width": 16,
+                "height": 32
+            },
+            {
+                "x": 100,
+                "y": 34,
+                "width": 16,
+                "height": 32
+            },
+            {
+                "x": 120,
+                "y": 34,
+                "width": 16,
+                "height": 32
+            },
+            {
+                "x": 140,
+                "y": 44,
+                "width": 16,
+                "height": 22
+            },
+            {
+                "x": 160,
+                "y": 37,
+                "width": 16,
+                "height": 29
+            },
+            {
+                "x": 180,
+                "y": 37,
+                "width": 16,
+                "height": 29
+            },
+            {
+                "x": 200,
+                "y": 37,
+                "width": 16,
+                "height": 29
+            }
+        ],
+        "right_big_fire": [
+            {
+                "x": 0,
+                "y": 68,
+                "width": 16,
+                "height": 32
+            },
+            {
+                "x": 20,
+                "y": 68,
+                "width": 16,
+                "height": 32
+            },
+            {
+                "x": 40,
+                "y": 68,
+                "width": 16,
+                "height": 32
+            },
+            {
+                "x": 60,
+                "y": 68,
+                "width": 16,
+                "height": 32
+            },
+            {
+                "x": 80,
+                "y": 68,
+                "width": 16,
+                "height": 32
+            },
+            {
+                "x": 100,
+                "y": 68,
+                "width": 16,
+                "height": 32
+            },
+            {
+                "x": 120,
+                "y": 68,
+                "width": 16,
+                "height": 32
+            },
+            {
+                "x": 140,
+                "y": 78,
+                "width": 16,
+                "height": 22
+            },
+            {
+                "x": 160,
+                "y": 71,
+                "width": 16,
+                "height": 29
+            },
+            {
+                "x": 180,
+                "y": 71,
+                "width": 16,
+                "height": 29
+            },
+            {
+                "x": 200,
+                "y": 71,
+                "width": 16,
+                "height": 29
+            }
+        ]
+    },
+    "speed": {
+        "max_walk_speed": 6,
+        "max_run_speed": 12,
+        "max_y_velocity": 11,
+        "walk_accel": 0.15,
+        "run_accel": 0.3,
+        "jump_velocity": -10.5
+    }
+}
