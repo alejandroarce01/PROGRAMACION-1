@@ -2,7 +2,7 @@
 
 # prueba de for
 clave = "PARANCUARITIRIMICUARO"
-for Letra in clave: 
+for Letra in clave:
     print(Letra)
 
 # validacion de digitos
@@ -24,7 +24,7 @@ print(f"total: {total}")
 
 ## entender range
 total2=0
-for n in range(1,7): 
+for n in range(1,7):
     if n==2: continue
     print(n)
     total2 +=n
@@ -34,7 +34,7 @@ print(total2)
 
 ## entender break
 total2=0
-for n in range(1,7): 
+for n in range(1,7):
     if n==4: break
     print(n)
     total2 +=n
@@ -70,13 +70,13 @@ for n in range (1,11):
 try:
     numero=int(input("Ingresa un numero entero:"))
     print(f"El numero entero es: {numero}")
-    
 
-except ValueError as log: 
+
+except ValueError as log:
     print("ESO no es un numero")
     print("este es el error:", log)
 
-else: 
+else:
     print("correcto")
 
 finally:
@@ -89,7 +89,7 @@ while True:
         break # dato correcto: salimos del ciclo
     except ValueError:
         print("Escribe solo números. Intenta otra vez.")
-           
+
 
 # redondeo con decimales
 
@@ -99,9 +99,29 @@ try:
     pago=T/A
     print("cada persona paga", round(pago,2),"dolares")
 
-except ValueError:  
+except ValueError:
     print("solo numeros")
 
 except ZeroDivisionError:
     print("no dividad para cero")
 
+
+## Registro de Nota
+#
+
+# try:
+    # nota=float(input("ingrese la nota del estudiante"))
+
+#pedir edad hasta que sea valida
+
+while True:
+    try:   
+        edad_usuario=int(input("cuantos años tienes?"))
+        if edad_usuario<0 or edad_usuario >120:
+            print("esa edad no es real, escribe un vlaor entre 0 y 120")
+        else: 
+            break #el dato es correcto salgo del ciclo
+    except ValueError:
+        print("escribe solo numeros enteros, intente otra vez")
+
+    print("Gracias, estas registrado", edad_usuario, "años")
