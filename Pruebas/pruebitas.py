@@ -91,3 +91,17 @@ while True:
         print("Escribe solo números. Intenta otra vez.")
            
 
+# redondeo con decimales
+
+try:
+    T=float(input("cuento se hizo?:"))
+    A=int(input("cuantos amigos son ?"))
+    pago=T/A
+    print("cada persona paga", round(pago,2),"dolares")
+
+except ValueError:  
+    print("solo numeros")
+
+except ZeroDivisionError:
+    print("no dividad para cero")
+
