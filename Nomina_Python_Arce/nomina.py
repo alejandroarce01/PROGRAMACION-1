@@ -124,6 +124,16 @@ else:
             print("Error: el bono no puede ser negativo.")
         except ValueError:
             print("Error: escriba solo números (ejemplo: 50 o 0).")
+    
+    # Diás de falta en el mes enter 0 y 30
+    while True:
+        try:
+            dias_falta = int(input("Días de falta en el mes de 0 a 30): "))
+            if dias_falta >= 0 and dias_falta <=30:
+                break
+            print("Error: los días de falta deben estar entre 0 y 30.")
+        except ValueError:
+            print("Error: escriba un numero entero (ejemplo: 2).")
  
     # --------------------------------------------------------
     # 4. CÁLCULO DE INGRESOS
@@ -148,8 +158,10 @@ else:
     # --------------------------------------------------------
     # 5. CÁLCULO DE DESCUENTOS Y SUELDO NETO
     # --------------------------------------------------------
-    aporte_iess = total_ingresos * 0.0945                  # aporte personal 9,45 %
-    total_descuentos = aporte_iess + anticipos
+    aporte_iess = total_ingresos * 0.0945 # aporte personal 9,45 %
+    valor_dia = sueldo_base / 30
+    descuento_faltas = dias_falta * valor_dia
+    total_descuentos = aporte_iess + anticipos + descuento_faltas
     sueldo_neto = total_ingresos - total_descuentos
  
     # --------------------------------------------------------
@@ -183,6 +195,7 @@ else:
     print("DESCUENTOS")
     print(f"Aporte IESS (9.45%)    : $ {aporte_iess:,.2f}")
     print(f"Anticipos/préstamos    : $ {anticipos:,.2f}")
+    print(f"Descuento por faltas   : $ {descuento_faltas:,.2f}")
     print(f"Total descuentos       : $ {total_descuentos:,.2f}")
     print("=" * 40)
     print(f"Sueldo neto: $ {sueldo_neto:.2f}")
